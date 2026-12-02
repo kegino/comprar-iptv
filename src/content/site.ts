@@ -8,7 +8,7 @@ export const SITE: SiteConfig = {
   "shortName": "ComprarIPTV",
   "tagline": "Comprar IPTV com segurança via Pix ou cartão após teste grátis de 5h",
   "homeTitle": "Comprar IPTV com Segurança: Pix Imediato após Teste Grátis",
-  "homeDescription": "Quer comprar IPTV confiável sem cair em golpe? Teste grátis por 5 horas sem cartão, confirme a estabilidade em 4K e ative seu plano via Pix ou cartão pelo WhatsApp.",
+  "homeDescription": "Quer comprar IPTV confiável? Teste grátis por 5 horas sem cartão, confirme a estabilidade em 4K e ative seu plano via Pix ou cartão pelo WhatsApp.",
   "themeColor": "#150e08",
   "layoutVariant": "spotlight",
   "whatsappPhone": "5562982658713",
