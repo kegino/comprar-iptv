@@ -52,4 +52,4 @@ docker run -p 8080:80 comprar-iptv
 4. Solicite a indexação da home e das páginas principais e acompanhe erros de rastreamento e de dados estruturados (FAQPage, Organization, WebSite, BreadcrumbList).
 5. Valide o JSON-LD das páginas com FAQ no validador de resultados ricos do Google antes de publicar.
 
-## Pendências marcadas com `Confirme no WhatsApp antes de assinar.` no site indicam dado real que falta e não foi inventado: depoimentos/avaliações, velocidade mínima recomendada, limite de telas simultâneas, formas de pagamento/prazo de ativação/reembolso, e-mail e horário de atendimento, grade exata de canais e dados de LGPD (DPO). Completar antes de divulgar como definitivo.
+## Dados confirmados: teste grátis de 5 horas; 2 telas simultâneas em todos os planos; atendimento 24h/7 dias pelo WhatsApp; pagamento via Pix e cartão; 100 Mbps já são suficientes para assistir. Contato apenas pelo WhatsApp, sem e-mail. Pendências reais: depoimentos (só entram depoimentos reais, com nome e aparelho), grade exata de canais e dados de LGPD (DPO).
