@@ -1,0 +1,18 @@
+{
+  "name": "ComprarIPTV — Comprar IPTV com segurança: o guia completo antes de assinar",
+  "short_name": "ComprarIPTV",
+  "description": "Quer comprar IPTV? Aprenda a escolher um fornecedor confiável, teste grátis antes de pagar e assine Mensal R$35, Trimestral R$90, Semestral R$170 ou Anual R$280.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
