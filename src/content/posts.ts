@@ -1,19 +1,18 @@
-import imgSemTravar from "@/assets/blog/iptv-sem-travar.webp";
-import imgComoEscolher from "@/assets/blog/como-escolher.webp";
-import imgSmartTv from "@/assets/blog/smart-tv.webp";
-import imgFutebol from "@/assets/blog/futebol.webp";
-import imgGuiaIptv from "@/assets/blog/guia-iptv.webp";
-import imgAppsIptv from "@/assets/blog/apps-iptv.webp";
-import imgIptv4k from "@/assets/blog/iptv-4k.webp";
-import imgIptvAndroid from "@/assets/blog/iptv-android.webp";
-import imgIptvLegal from "@/assets/blog/iptv-legal.webp";
-import imgIptvVsStreaming from "@/assets/blog/iptv-vs-streaming.webp";
-import imgPagamentoSeguro from "@/assets/blog/pagamento-seguro.webp";
+import imgPost0 from "@/assets/blog/como-comprar-iptv-com-seguranca.webp";
+import imgPost1 from "@/assets/blog/comprar-iptv-cartao-de-credito.webp";
+import imgPost2 from "@/assets/blog/comprar-iptv-mensal-ou-anual.webp";
+import imgPost3 from "@/assets/blog/comprar-iptv-para-smart-tv.webp";
+import imgPost4 from "@/assets/blog/comprar-iptv-pix-como-funciona.webp";
+import imgPost5 from "@/assets/blog/erros-ao-comprar-iptv.webp";
+import imgPost6 from "@/assets/blog/golpes-ao-comprar-iptv.webp";
+import imgPost7 from "@/assets/blog/iptv-barato-ou-confiavel.webp";
+import imgPost8 from "@/assets/blog/iptv-para-iniciantes.webp";
+import imgPost9 from "@/assets/blog/o-que-verificar-antes-de-comprar-iptv.webp";
 import type { BlogPost } from "./types";
 
 export const POSTS: BlogPost[] = [
 {
-  "image": imgPagamentoSeguro,
+  "image": imgPost0,
   "slug": "como-comprar-iptv-com-seguranca",
   "title": "Como comprar IPTV com segurança: 7 verificações antes de pagar",
   "seoTitle": "Como comprar IPTV com segurança: 7 verificações antes de pagar | Blog Comprar IPTV",
@@ -99,7 +98,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgPagamentoSeguro,
+  "image": imgPost1,
   "slug": "comprar-iptv-cartao-de-credito",
   "title": "Comprar IPTV no cartão de crédito: vale a pena?",
   "seoTitle": "Comprar IPTV no cartão de crédito: vale a pena? | Blog Comprar IPTV",
@@ -189,7 +188,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgPagamentoSeguro,
+  "image": imgPost2,
   "slug": "comprar-iptv-mensal-ou-anual",
   "title": "Comprar IPTV mensal ou anual: qual plano escolher?",
   "seoTitle": "Comprar IPTV mensal ou anual: qual plano escolher? | Blog Comprar IPTV",
@@ -281,7 +280,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgPagamentoSeguro,
+  "image": imgPost3,
   "slug": "comprar-iptv-para-smart-tv",
   "title": "Comprar IPTV para Smart TV: o que conferir antes",
   "seoTitle": "Comprar IPTV para Smart TV: o que conferir antes | Blog Comprar IPTV",
@@ -370,7 +369,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgPagamentoSeguro,
+  "image": imgPost4,
   "slug": "comprar-iptv-pix-como-funciona",
   "title": "Comprar IPTV no Pix: como funciona o pagamento",
   "seoTitle": "Comprar IPTV no Pix: como funciona o pagamento | Blog Comprar IPTV",
@@ -459,7 +458,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgPagamentoSeguro,
+  "image": imgPost5,
   "slug": "erros-ao-comprar-iptv",
   "title": "5 erros de quem compra IPTV pela primeira vez",
   "seoTitle": "5 erros de quem compra IPTV pela primeira vez | Blog Comprar IPTV",
@@ -544,7 +543,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgPagamentoSeguro,
+  "image": imgPost6,
   "slug": "golpes-ao-comprar-iptv",
   "title": "Golpes ao comprar IPTV: 8 sinais de fraude",
   "seoTitle": "Golpes ao comprar IPTV: 8 sinais de fraude | Blog Comprar IPTV",
@@ -644,7 +643,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgPagamentoSeguro,
+  "image": imgPost7,
   "slug": "iptv-barato-ou-confiavel",
   "title": "IPTV barato ou IPTV confiável: o que o preço esconde",
   "seoTitle": "IPTV barato ou IPTV confiável: o que o preço esconde | Blog Comprar IPTV",
@@ -709,7 +708,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgGuiaIptv,
+  "image": imgPost8,
   "slug": "iptv-para-iniciantes",
   "title": "IPTV para iniciantes: o que é e como começar",
   "seoTitle": "IPTV para iniciantes: o que é e como começar | Blog Comprar IPTV",
@@ -803,7 +802,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgPagamentoSeguro,
+  "image": imgPost9,
   "slug": "o-que-verificar-antes-de-comprar-iptv",
   "title": "O que verificar antes de comprar IPTV: checklist",
   "seoTitle": "O que verificar antes de comprar IPTV: checklist | Blog Comprar IPTV",
