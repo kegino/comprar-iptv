@@ -21,7 +21,7 @@ export const SITE: SiteConfig = {
   "heroLead": "Antes de gastar dinheiro com promessas vazias, valide tudo em 5 horas grátis sem cartão. Planos transparentes a partir de R$35 com 2 telas, Pix imediato e atendimento pós-venda.",
   "heroPrimaryCta": "Testar Antes de Comprar",
   "heroSecondaryCta": "Comprar Plano via WhatsApp",
-  "heroAlt": "Cinema em casa 4K com assinatura IPTV segura — Comprar IPTV",
+  "heroAlt": "Cinema em casa 4K com assinatura IPTV segura, Comprar IPTV",
   "heroSpecs": [
     {
       "label": "Garantia Prévia",
@@ -49,7 +49,7 @@ export const SITE: SiteConfig = {
   "benefitsEyebrow": "Compra sem susto",
   "benefitsTitleStart": "Por que comprar conosco é",
   "benefitsTitleHighlight": "mais seguro",
-  "benefitsDescription": "Transparência total no valor, nas formas de pagamento e no pós-venda — sem sumiço depois do Pix.",
+  "benefitsDescription": "Transparência total no valor, nas formas de pagamento e no pós-venda, sem sumiço depois do Pix.",
   "benefits": [
     {
       "icon": "shield",
@@ -69,7 +69,7 @@ export const SITE: SiteConfig = {
     {
       "icon": "layers",
       "title": "Preços claros e justos",
-      "desc": "Mensal R$35, Trimestral R$90, Semestral R$170 ou Anual R$280 — sem taxa extra de instalação."
+      "desc": "Mensal R$35, Trimestral R$90, Semestral R$170 ou Anual R$280, sem taxa extra de instalação."
     },
     {
       "icon": "film",
@@ -109,7 +109,7 @@ export const SITE: SiteConfig = {
   ],
   "plansEyebrow": "Tabela transparente",
   "plansTitle": "Escolha seu plano para assinar hoje",
-  "plansDescription": "Todos os planos entregam o mesmo catálogo 4K completo e 2 telas — você só escolhe o ciclo.",
+  "plansDescription": "Todos os planos entregam o mesmo catálogo 4K completo e 2 telas, você só escolhe o ciclo.",
   "planFeatures": [
     "35.000+ Canais ao vivo",
     "Filmes e Séries atualizados",
