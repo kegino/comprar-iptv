@@ -52,7 +52,7 @@ export const POSTS: BlogPost[] = [
       "id": "t4",
       "heading": "4. Desconfie do preço impossível",
       "paragraphs": [
-        "Preço muito abaixo do mercado costuma vir acompanhado de instabilidade, catálogo desatualizado ou revenda sem suporte. Os planos deste site são Mensal R$35, Trimestral R$90, Semestral R$170 e Anual R$280 — valores que cobrem servidores, suporte e manutenção. Compare, mas desconfie de quem promete o mesmo por uma fração disso."
+        "Preço muito abaixo do mercado costuma vir acompanhado de instabilidade, catálogo desatualizado ou revenda sem suporte. Os planos deste site são Mensal R$35, Trimestral R$100, Semestral R$170 e Anual R$300 — valores que cobrem servidores, suporte e manutenção. Compare, mas desconfie de quem promete o mesmo por uma fração disso."
       ],
       "bullets": []
     },
@@ -68,7 +68,7 @@ export const POSTS: BlogPost[] = [
       "id": "t6",
       "heading": "6. Comece pelo plano curto",
       "paragraphs": [
-        "Mesmo depois de um bom teste, comece pelo Mensal (R$35) ou pelo Trimestral (R$90). Se o serviço se mantiver estável por um ou três meses, aí vale considerar o Semestral ou o Anual, que têm o menor custo mensal. Assinatura longa é prêmio para quem já provou que entrega."
+        "Mesmo depois de um bom teste, comece pelo Mensal (R$35) ou pelo Trimestral (R$100). Se o serviço se mantiver estável por um ou três meses, aí vale considerar o Semestral ou o Anual, que têm o menor custo mensal. Assinatura longa é prêmio para quem já provou que entrega."
       ],
       "bullets": []
     },
@@ -146,7 +146,7 @@ export const POSTS: BlogPost[] = [
       "paragraphs": [],
       "bullets": [
         "Teste o serviço antes de pagar: peça o teste grátis de 4 horas.",
-        "Confirme o plano e o valor: Mensal R$35, Trimestral R$90, Semestral R$170 ou Anual R$280.",
+        "Confirme o plano e o valor: Mensal R$35, Trimestral R$100, Semestral R$170 ou Anual R$300.",
         "Confirme o que está incluído e a compatibilidade com o seu aparelho.",
         "Verifique se há cobrança recorrente: confirme as condições de renovação no WhatsApp antes de assinar"
       ]
@@ -192,7 +192,7 @@ export const POSTS: BlogPost[] = [
   "slug": "comprar-iptv-mensal-ou-anual",
   "title": "Comprar IPTV mensal ou anual: qual plano escolher?",
   "seoTitle": "Comprar IPTV mensal ou anual: qual plano escolher? | Blog Comprar IPTV",
-  "description": "Comprar IPTV mensal ou anual: compare os planos Mensal R$35, Trimestral R$90, Semestral R$170 e Anual R$280 e descubra qual vale mais para o seu uso.",
+  "description": "Comprar IPTV mensal ou anual: compare os planos Mensal R$35, Trimestral R$100, Semestral R$170 e Anual R$300 e descubra qual vale mais para o seu uso.",
   "lead": "A dúvida é clássica: pagar mês a mês ou fechar o ano e economizar? A resposta depende de quanto você já conhece o serviço. Este guia compara os quatro planos com números e mostra quando cada um vale a pena.",
   "imageAlt": "Comprar IPTV mensal ou anual: qual plano escolher? | Comprar IPTV",
   "date": "2026-11-15",
@@ -208,9 +208,9 @@ export const POSTS: BlogPost[] = [
       ],
       "bullets": [
         "Mensal — R$35: R$35 por mês. Flexibilidade máxima, sem compromisso.",
-        "Trimestral — R$90: R$30 por mês. Economia de R$15 em relação a três meses avulsos.",
+        "Trimestral — R$100: R$ 33,33 por mês. Economia de R$5 em relação a três meses avulsos.",
         "Semestral — R$170: cerca de R$28,33 por mês. Economia de R$40 em relação a seis meses avulsos.",
-        "Anual — R$280: cerca de R$23,33 por mês. Economia de R$140 em relação a doze meses avulsos."
+        "Anual — R$300: cerca de R$25,00 por mês. Economia de R$120 em relação a doze meses avulsos."
       ]
     },
     {
@@ -235,7 +235,7 @@ export const POSTS: BlogPost[] = [
       "id": "t4",
       "heading": "4. Quando o anual vale a pena",
       "paragraphs": [
-        "O anual vale para quem já usa o serviço há meses, assiste todos os dias e quer o menor custo mensal — cerca de R$23,33. É o plano de quem já decidiu, não de quem ainda está testando.",
+        "O anual vale para quem já usa o serviço há meses, assiste todos os dias e quer o menor custo mensal — cerca de R$25,00. É o plano de quem já decidiu, não de quem ainda está testando.",
         "Antes de fechar o ano, confirme as regras no WhatsApp antes de assinar e anote a data de vencimento para não ser pego de surpresa."
       ],
       "bullets": []
@@ -256,7 +256,7 @@ export const POSTS: BlogPost[] = [
       "id": "faq",
       "heading": "Perguntas frequentes",
       "paragraphs": [
-        "Qual é o plano IPTV mais barato por mês?O Anual (R$280), com cerca de R$23,33 por mês. Mas ele só vale a pena para quem já conhece e usa o serviço há meses.",
+        "Qual é o plano IPTV mais barato por mês?O Anual (R$300), com cerca de R$25,00 por mês. Mas ele só vale a pena para quem já conhece e usa o serviço há meses.",
         "Posso mudar de plano depois?Fale no WhatsApp para verificar as condições de troca de plano. Para troca de plano e valores proporcionais, fale no WhatsApp.",
         "O plano mensal tem os mesmos canais que o anual?Sim, os planos diferem no período e no preço, não no catálogo. São 2 telas simultâneas em todos os planos.",
         "Resumo: Pronto para testar? Peça o teste grátis de 4 horas no WhatsApp e avalie o serviço antes de assinar. Depois, veja os planos e leia também como comprar IPTV com segurança."
@@ -336,7 +336,7 @@ export const POSTS: BlogPost[] = [
       "id": "t5",
       "heading": "5. Depois do teste: qual plano escolher",
       "paragraphs": [
-        "Se o teste na TV foi bom, comece pelo Mensal (R$35) ou pelo Trimestral (R$90). Depois de um período estável, vale considerar o Semestral (R$170) ou o Anual (R$280), com menor custo mensal.",
+        "Se o teste na TV foi bom, comece pelo Mensal (R$35) ou pelo Trimestral (R$100). Depois de um período estável, vale considerar o Semestral (R$170) ou o Anual (R$300), com menor custo mensal.",
         "Anote a data de vencimento e guarde os dados de acesso: se trocar de TV, o atendimento pode ajudar a vincular o acesso ao novo aparelho. São 2 telas simultâneas em todos os planos. Para troca de aparelho, fale no WhatsApp."
       ],
       "bullets": []
@@ -385,7 +385,7 @@ export const POSTS: BlogPost[] = [
       "id": "t1",
       "heading": "1. Passo a passo do pagamento via Pix",
       "paragraphs": [
-        "O processo é simples. Primeiro, escolha o plano — Mensal R$35, Trimestral R$90, Semestral R$170 ou Anual R$280 — e chame no WhatsApp. O atendimento confirma o plano e envia a chave Pix ou o QR Code para o pagamento. Você paga pelo aplicativo do seu banco, como qualquer Pix, e envia o comprovante na mesma conversa.",
+        "O processo é simples. Primeiro, escolha o plano — Mensal R$35, Trimestral R$100, Semestral R$170 ou Anual R$300 — e chame no WhatsApp. O atendimento confirma o plano e envia a chave Pix ou o QR Code para o pagamento. Você paga pelo aplicativo do seu banco, como qualquer Pix, e envia o comprovante na mesma conversa.",
         "Não é preciso informar senha do banco, token ou qualquer dado além do necessário para a conversa. Se alguém pedir a sua senha ou um código de confirmação do banco, pare: nenhum pagamento legítimo por Pix pede isso."
       ],
       "bullets": []
@@ -449,7 +449,7 @@ export const POSTS: BlogPost[] = [
     },
     {
       "q": "Qual o ponto principal sobre Passo a passo do pagamento via Pix?",
-      "a": "O processo é simples. Primeiro, escolha o plano — Mensal R$35, Trimestral R$90, Semestral R$170 ou Anual R$280 — e chame no WhatsApp. O atendimento confirma o plano e envia a chave Pix ou o QR Code para o pagamento. Você paga pelo aplicativo do seu banco, como..."
+      "a": "O processo é simples. Primeiro, escolha o plano — Mensal R$35, Trimestral R$100, Semestral R$170 ou Anual R$300 — e chame no WhatsApp. O atendimento confirma o plano e envia a chave Pix ou o QR Code para o pagamento. Você paga pelo aplicativo do seu banco, como..."
     },
     {
       "q": "Posso testar grátis antes de assinar Comprar IPTV?",
@@ -483,7 +483,7 @@ export const POSTS: BlogPost[] = [
       "id": "t2",
       "heading": "2. Escolher só pelo preço mais baixo",
       "paragraphs": [
-        "Preço muito abaixo do mercado raramente é vantagem: costuma vir com instabilidade, catálogo desatualizado e suporte inexistente. Os planos deste site são Mensal R$35, Trimestral R$90, Semestral R$170 e Anual R$280 — valores que cobrem servidores, suporte e manutenção.",
+        "Preço muito abaixo do mercado raramente é vantagem: costuma vir com instabilidade, catálogo desatualizado e suporte inexistente. Os planos deste site são Mensal R$35, Trimestral R$100, Semestral R$170 e Anual R$300 — valores que cobrem servidores, suporte e manutenção.",
         "Compare preços, mas compare também o que está incluído: estabilidade, atendimento e compatibilidade com o seu aparelho. O plano mais barato que não funciona é o mais caro."
       ],
       "bullets": []
@@ -501,7 +501,7 @@ export const POSTS: BlogPost[] = [
       "id": "t4",
       "heading": "4. Assinar o plano anual na primeira compra",
       "paragraphs": [
-        "O plano anual tem o menor custo mensal, mas só vale a pena quando você já confia no serviço. Na primeira compra, comece pelo Mensal (R$35) ou pelo Trimestral (R$90). Se o serviço se mantiver estável por um ou três meses, aí sim vale migrar para o Semestral ou o Anual.",
+        "O plano anual tem o menor custo mensal, mas só vale a pena quando você já confia no serviço. Na primeira compra, comece pelo Mensal (R$35) ou pelo Trimestral (R$100). Se o serviço se mantiver estável por um ou três meses, aí sim vale migrar para o Semestral ou o Anual.",
         "Assinatura longa é prêmio para quem já provou que entrega — não aposta para quem ainda não testou."
       ],
       "bullets": []
@@ -521,7 +521,7 @@ export const POSTS: BlogPost[] = [
       "paragraphs": [
         "Qual é o erro mais comum na primeira compra de IPTV?Pagar antes de testar. O teste grátis de 4 horas permite avaliar canais, estabilidade e compatibilidade sem gastar nada.",
         "IPTV muito barato é golpe?Nem sempre, mas preço muito abaixo do mercado é um sinal de alerta forte: desconfie de instabilidade, falta de suporte e promessas impossíveis, como canais pagos sem licença ou PPV grátis.",
-        "Qual plano escolher na primeira compra?O Mensal (R$35) ou o Trimestral (R$90). Depois de um ou três meses de uso estável, vale considerar o Semestral ou o Anual.",
+        "Qual plano escolher na primeira compra?O Mensal (R$35) ou o Trimestral (R$100). Depois de um ou três meses de uso estável, vale considerar o Semestral ou o Anual.",
         "Resumo: Pronto para testar? Peça o teste grátis de 4 horas no WhatsApp e avalie o serviço antes de assinar. Depois, veja os planos e leia também como comprar IPTV com segurança."
       ],
       "bullets": []
@@ -560,7 +560,7 @@ export const POSTS: BlogPost[] = [
       "heading": "1. Preço impossível e promessa de 'tudo liberado'",
       "paragraphs": [
         "Anúncio que promete todos os canais do mundo por um valor simbólico, para sempre, está vendendo ilusão. Serviço estável tem custo — servidores, suporte, manutenção — e preço muito abaixo do mercado não fecha a conta.",
-        "Compare com os planos deste site: Mensal R$35, Trimestral R$90, Semestral R$170 e Anual R$280. Ofertas muito abaixo disso merecem desconfiança imediata."
+        "Compare com os planos deste site: Mensal R$35, Trimestral R$100, Semestral R$170 e Anual R$300. Ofertas muito abaixo disso merecem desconfiança imediata."
       ],
       "bullets": []
     },
@@ -679,7 +679,7 @@ export const POSTS: BlogPost[] = [
       "id": "sec-3",
       "heading": "Como comparar de verdade",
       "paragraphs": [
-        "Compare o custo por mês, não o valor total: Mensal R$35 (R$35/mês), Trimestral R$90 (R$30/mês), Semestral R$170 (cerca de R$28,33/mês) e Anual R$280 (cerca de R$23,33/mês). Depois compare o que vem junto: teste grátis de 4 horas, suporte no WhatsApp, 35.000+ canais, filmes e séries, qualidade até 4K e funcionamento em Smart TV, TV Box, celular e computador."
+        "Compare o custo por mês, não o valor total: Mensal R$35 (R$35/mês), Trimestral R$100 (R$33,33/mês), Semestral R$170 (cerca de R$28,33/mês) e Anual R$300 (cerca de R$25,00/mês). Depois compare o que vem junto: teste grátis de 4 horas, suporte no WhatsApp, 35.000+ canais, filmes e séries, qualidade até 4K e funcionamento em Smart TV, TV Box, celular e computador."
       ],
       "bullets": []
     },
@@ -754,7 +754,7 @@ export const POSTS: BlogPost[] = [
       "id": "t4",
       "heading": "4. Como pedir o teste grátis de 4 horas",
       "paragraphs": [
-        "O teste não pede cartão e não tem cobrança: quando termina, expira sozinho. Se gostar, escolha um plano — Mensal R$35, Trimestral R$90, Semestral R$170 ou Anual R$280."
+        "O teste não pede cartão e não tem cobrança: quando termina, expira sozinho. Se gostar, escolha um plano — Mensal R$35, Trimestral R$100, Semestral R$170 ou Anual R$300."
       ],
       "bullets": [
         "Chame no WhatsApp pelo botão desta página.",
@@ -856,7 +856,7 @@ export const POSTS: BlogPost[] = [
       "paragraphs": [],
       "bullets": [
         "Atendimento: faça uma pergunta antes de pagar e veja como respondem. É esse atendimento que você vai precisar depois.",
-        "Preço: Mensal R$35, Trimestral R$90, Semestral R$170, Anual R$280. Desconfie de valores muito abaixo disso.",
+        "Preço: Mensal R$35, Trimestral R$100, Semestral R$170, Anual R$300. Desconfie de valores muito abaixo disso.",
         "Comprovante: pague por Pix, guarde o comprovante e anote a data de vencimento do plano.",
         "Renovação: As condições de renovação devem ser confirmadas no WhatsApp antes de assinar."
       ]

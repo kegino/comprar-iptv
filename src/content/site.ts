@@ -69,7 +69,7 @@ export const SITE: SiteConfig = {
     {
       "icon": "layers",
       "title": "Preços claros e justos",
-      "desc": "Mensal R$35, Trimestral R$90, Semestral R$170 ou Anual R$280, sem taxa extra de instalação."
+      "desc": "Mensal R$35, Trimestral R$100, Semestral R$170 ou Anual R$300, sem taxa extra de instalação."
     },
     {
       "icon": "film",
@@ -136,7 +136,7 @@ export const SITE: SiteConfig = {
     {
       "id": "trimestral",
       "name": "Trimestral",
-      "price": "R$90",
+      "price": "R$100",
       "period": "3 meses de acesso",
       "note": "Equivale a R$30,00/mês",
       "keyword": "Plano Trimestral Comprar IPTV",
@@ -154,9 +154,9 @@ export const SITE: SiteConfig = {
     {
       "id": "anual",
       "name": "Anual",
-      "price": "R$280",
+      "price": "R$300",
       "period": "12 meses de acesso",
-      "note": "Equivale a R$23,33/mês",
+      "note": "Equivale a R$25,00/mês",
       "keyword": "Plano Anual Comprar IPTV",
       "featured": false
     }
@@ -172,7 +172,7 @@ export const SITE: SiteConfig = {
     {
       "n": "02",
       "title": "Escolha o plano ideal",
-      "desc": "Opte pelo Mensal (R$35), Trimestral (R$90), Semestral (R$170) ou Anual (R$280)."
+      "desc": "Opte pelo Mensal (R$35), Trimestral (R$100), Semestral (R$170) ou Anual (R$300)."
     },
     {
       "n": "03",
@@ -194,7 +194,7 @@ export const SITE: SiteConfig = {
     {
       "n": "03",
       "title": "Defina a duração do plano",
-      "desc": "Comece pelo mensal de R$35 ou economize até 33% com o plano anual de R$280."
+      "desc": "Comece pelo mensal de R$35 ou economize até 33% com o plano anual de R$300."
     },
     {
       "n": "04",
@@ -241,7 +241,7 @@ export const SITE: SiteConfig = {
     },
     {
       "q": "Qual plano é melhor para quem está comprando pela primeira vez?",
-      "a": "Recomendamos fazer o teste de 4h e começar pelo Mensal (R$35) ou Trimestral (R$90); depois que aprovar no dia a dia, o Anual (R$280) gera a maior economia."
+      "a": "Recomendamos fazer o teste de 4h e começar pelo Mensal (R$35) ou Trimestral (R$100); depois que aprovar no dia a dia, o Anual (R$300) gera a maior economia."
     }
   ],
   "extraFaq": [
@@ -287,8 +287,8 @@ export const SITE: SiteConfig = {
       "label": "Assinar Iptv",
       "title": "Assinar IPTV: passo a passo para ativar hoje",
       "seoTitle": "Assinar IPTV: passo a passo para ativar hoje | Comprar IPTV",
-      "description": "Como assinar IPTV passo a passo: teste grátis, escolha do plano Mensal R$35, Trimestral R$90, Semestral R$170 ou Anual R$280 e ativação pelo WhatsApp.",
-      "lead": "Como assinar IPTV passo a passo: teste grátis, escolha do plano Mensal R$35, Trimestral R$90, Semestral R$170 ou Anual R$280 e ativação pelo WhatsApp.",
+      "description": "Como assinar IPTV passo a passo: teste grátis, escolha do plano Mensal R$35, Trimestral R$100, Semestral R$170 ou Anual R$300 e ativação pelo WhatsApp.",
+      "lead": "Como assinar IPTV passo a passo: teste grátis, escolha do plano Mensal R$35, Trimestral R$100, Semestral R$170 ou Anual R$300 e ativação pelo WhatsApp.",
       "keyword": "assinar iptv",
       "blocks": [
         {
@@ -301,7 +301,7 @@ export const SITE: SiteConfig = {
         {
           "heading": "Passo 2 — Escolha o plano",
           "paragraphs": [
-            "Mensal R$35 (1 mês), Trimestral R$90 (3 meses), Semestral R$170 (6 meses) ou Anual R$280 (1 ano). Todos incluem 35.000+ canais, filmes, séries, qualidade até 4K, futebol e esportes. Na primeira assinatura, o Mensal ou o Trimestral são as escolhas mais prudentes."
+            "Mensal R$35 (1 mês), Trimestral R$100 (3 meses), Semestral R$170 (6 meses) ou Anual R$300 (1 ano). Todos incluem 35.000+ canais, filmes, séries, qualidade até 4K, futebol e esportes. Na primeira assinatura, o Mensal ou o Trimestral são as escolhas mais prudentes."
           ],
           "bullets": []
         },
@@ -344,7 +344,7 @@ export const SITE: SiteConfig = {
         },
         {
           "q": "Passo 2 — Escolha o plano em Comprar IPTV?",
-          "a": "Mensal R$35 (1 mês), Trimestral R$90 (3 meses), Semestral R$170 (6 meses) ou Anual R$280 (1 ano). Todos incluem 35.000+ canais, filmes, séries, qualidade até 4K, futebol e esportes. Na primeira assinatura, o Mensal ou o Trimestral são as escolhas mais prudentes."
+          "a": "Mensal R$35 (1 mês), Trimestral R$100 (3 meses), Semestral R$170 (6 meses) ou Anual R$300 (1 ano). Todos incluem 35.000+ canais, filmes, séries, qualidade até 4K, futebol e esportes. Na primeira assinatura, o Mensal ou o Trimestral são as escolhas mais prudentes."
         },
         {
           "q": "Passo 3 — Pagamento via Pix em Comprar IPTV?",
@@ -357,8 +357,8 @@ export const SITE: SiteConfig = {
       "label": "Assinatura Iptv",
       "title": "Assinatura IPTV: planos, preços e o que está incluído",
       "seoTitle": "Assinatura IPTV: planos, preços e o que está incluído | Comprar IPTV",
-      "description": "Assinatura IPTV Mensal R$35, Trimestral R$90, Semestral R$170 e Anual R$280: o que cada plano inclui, como renovar e como escolher a duração ideal.",
-      "lead": "Assinatura IPTV Mensal R$35, Trimestral R$90, Semestral R$170 e Anual R$280: o que cada plano inclui, como renovar e como escolher a duração ideal.",
+      "description": "Assinatura IPTV Mensal R$35, Trimestral R$100, Semestral R$170 e Anual R$300: o que cada plano inclui, como renovar e como escolher a duração ideal.",
+      "lead": "Assinatura IPTV Mensal R$35, Trimestral R$100, Semestral R$170 e Anual R$300: o que cada plano inclui, como renovar e como escolher a duração ideal.",
       "keyword": "assinatura iptv",
       "blocks": [
         {
