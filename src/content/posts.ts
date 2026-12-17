@@ -28,7 +28,7 @@ export const POSTS: BlogPost[] = [
       "id": "t1",
       "heading": "1. Peça o teste grátis — sempre",
       "paragraphs": [
-        "Qualquer fornecedor sério oferece teste. Se a resposta for \"só pagando\", pare por aí. O teste de 5 horas existe justamente para você avaliar canais ao vivo, filmes, séries e estabilidade sem gastar nada e sem informar cartão. Peça pelo WhatsApp e anote o que testar: o canal que você mais assiste, um filme em 4K e, se possível, um jogo ao vivo."
+        "Qualquer fornecedor sério oferece teste. Se a resposta for \"só pagando\", pare por aí. O teste de 4 horas existe justamente para você avaliar canais ao vivo, filmes, séries e estabilidade sem gastar nada e sem informar cartão. Peça pelo WhatsApp e anote o que testar: o canal que você mais assiste, um filme em 4K e, se possível, um jogo ao vivo."
       ],
       "bullets": []
     },
@@ -85,15 +85,15 @@ export const POSTS: BlogPost[] = [
   "faq": [
     {
       "q": "Este guia sobre como comprar iptv com segurança funciona com Comprar IPTV?",
-      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Comprar IPTV, e você pode validar antes com 5 horas de teste grátis."
+      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Comprar IPTV, e você pode validar antes com 4 horas de teste grátis."
     },
     {
       "q": "Qual o ponto principal sobre Peça o teste grátis — sempre?",
-      "a": "Qualquer fornecedor sério oferece teste. Se a resposta for \"só pagando\", pare por aí. O teste de 5 horas existe justamente para você avaliar canais ao vivo, filmes, séries e estabilidade sem gastar nada e sem informar cartão. Peça pelo WhatsApp e anote o que t..."
+      "a": "Qualquer fornecedor sério oferece teste. Se a resposta for \"só pagando\", pare por aí. O teste de 4 horas existe justamente para você avaliar canais ao vivo, filmes, séries e estabilidade sem gastar nada e sem informar cartão. Peça pelo WhatsApp e anote o que t..."
     },
     {
       "q": "Posso testar grátis antes de assinar Comprar IPTV?",
-      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso."
+      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 4 horas sem cartão e sem compromisso."
     }
   ]
 },
@@ -145,7 +145,7 @@ export const POSTS: BlogPost[] = [
       "heading": "4. O que verificar antes de informar os dados",
       "paragraphs": [],
       "bullets": [
-        "Teste o serviço antes de pagar: peça o teste grátis de 5 horas.",
+        "Teste o serviço antes de pagar: peça o teste grátis de 4 horas.",
         "Confirme o plano e o valor: Mensal R$35, Trimestral R$90, Semestral R$170 ou Anual R$280.",
         "Confirme o que está incluído e a compatibilidade com o seu aparelho.",
         "Verifique se há cobrança recorrente: confirme as condições de renovação no WhatsApp antes de assinar"
@@ -167,7 +167,7 @@ export const POSTS: BlogPost[] = [
         "Dá para comprar IPTV no cartão de crédito?Aceitamos Pix e cartão de crédito. O Pix é o meio mais comum e o mais rápido para liberar o acesso.",
         "É seguro informar o cartão para comprar IPTV?Só pague pelos canais oficiais e nunca envie foto do cartão ou senhas por mensagem. Na dúvida, prefira o Pix, que não exige dados do cartão.",
         "Posso parcelar o plano anual?O parcelamento no cartão deve ser confirmado no WhatsApp antes de assinar. Pergunte ao atendimento antes de fechar o plano.",
-        "Resumo: Pronto para testar? Peça o teste grátis de 5 horas no WhatsApp e avalie o serviço antes de assinar. Depois, veja os planos e leia também como funciona o pagamento no Pix."
+        "Resumo: Pronto para testar? Peça o teste grátis de 4 horas no WhatsApp e avalie o serviço antes de assinar. Depois, veja os planos e leia também como funciona o pagamento no Pix."
       ],
       "bullets": []
     }
@@ -175,7 +175,7 @@ export const POSTS: BlogPost[] = [
   "faq": [
     {
       "q": "Este guia sobre comprar iptv no cartão de crédito funciona com Comprar IPTV?",
-      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Comprar IPTV, e você pode validar antes com 5 horas de teste grátis."
+      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Comprar IPTV, e você pode validar antes com 4 horas de teste grátis."
     },
     {
       "q": "Qual o ponto principal sobre Quando o cartão vale a pena?",
@@ -183,7 +183,7 @@ export const POSTS: BlogPost[] = [
     },
     {
       "q": "Posso testar grátis antes de assinar Comprar IPTV?",
-      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso."
+      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 4 horas sem cartão e sem compromisso."
     }
   ]
 },
@@ -247,7 +247,7 @@ export const POSTS: BlogPost[] = [
         "Seguindo essa ordem, você nunca paga um ano por um serviço que ainda não conhece — e nunca paga mês a mês por um serviço que já provou que vale."
       ],
       "bullets": [
-        "Já testei o serviço? Não → teste grátis de 5 horas, depois mensal. Sim → próximo passo.",
+        "Já testei o serviço? Não → teste grátis de 4 horas, depois mensal. Sim → próximo passo.",
         "Uso todo mês? Não → mensal. Sim → trimestral ou semestral.",
         "Uso há meses e não troco? Sim → anual."
       ]
@@ -259,7 +259,7 @@ export const POSTS: BlogPost[] = [
         "Qual é o plano IPTV mais barato por mês?O Anual (R$280), com cerca de R$23,33 por mês. Mas ele só vale a pena para quem já conhece e usa o serviço há meses.",
         "Posso mudar de plano depois?Fale no WhatsApp para verificar as condições de troca de plano. Para troca de plano e valores proporcionais, fale no WhatsApp.",
         "O plano mensal tem os mesmos canais que o anual?Sim, os planos diferem no período e no preço, não no catálogo. São 2 telas simultâneas em todos os planos.",
-        "Resumo: Pronto para testar? Peça o teste grátis de 5 horas no WhatsApp e avalie o serviço antes de assinar. Depois, veja os planos e leia também como comprar IPTV com segurança."
+        "Resumo: Pronto para testar? Peça o teste grátis de 4 horas no WhatsApp e avalie o serviço antes de assinar. Depois, veja os planos e leia também como comprar IPTV com segurança."
       ],
       "bullets": []
     }
@@ -267,7 +267,7 @@ export const POSTS: BlogPost[] = [
   "faq": [
     {
       "q": "Este guia sobre comprar iptv mensal ou anual funciona com Comprar IPTV?",
-      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Comprar IPTV, e você pode validar antes com 5 horas de teste grátis."
+      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Comprar IPTV, e você pode validar antes com 4 horas de teste grátis."
     },
     {
       "q": "Qual o ponto principal sobre Os quatro planos, lado a lado?",
@@ -275,7 +275,7 @@ export const POSTS: BlogPost[] = [
     },
     {
       "q": "Posso testar grátis antes de assinar Comprar IPTV?",
-      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso."
+      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 4 horas sem cartão e sem compromisso."
     }
   ]
 },
@@ -297,7 +297,7 @@ export const POSTS: BlogPost[] = [
       "heading": "1. Samsung ou LG: o aplicativo muda",
       "paragraphs": [
         "Em TVs Samsung (Tizen) e LG (webOS), o aplicativo mais usado é o IBO Player, disponível na loja oficial da TV. Em TVs com Android TV ou Google TV, as opções incluem Smarters e XCIPTV, instalados pela Play Store.",
-        "Antes de comprar, confirme qual aplicativo roda na sua TV — e instale-o antes de pedir o teste, para não gastar as 5 horas com instalação."
+        "Antes de comprar, confirme qual aplicativo roda na sua TV — e instale-o antes de pedir o teste, para não gastar as 4 horas com instalação."
       ],
       "bullets": []
     },
@@ -309,7 +309,7 @@ export const POSTS: BlogPost[] = [
       ],
       "bullets": [
         "Instale o aplicativo pela loja oficial da TV.",
-        "Peça o teste grátis de 5 horas no WhatsApp, informando a marca da TV.",
+        "Peça o teste grátis de 4 horas no WhatsApp, informando a marca da TV.",
         "Receba os dados de acesso e siga o passo a passo enviado.",
         "Teste os canais que você mais assiste, um filme em 4K e, se possível, um jogo ao vivo."
       ]
@@ -348,7 +348,7 @@ export const POSTS: BlogPost[] = [
         "Qual aplicativo de IPTV usar na Smart TV Samsung ou LG?O IBO Player é o mais comum nessas TVs, instalado pela loja oficial. Em TVs com Android TV, Smarters e XCIPTV também são opções.",
         "Preciso de TV Box para usar IPTV na Smart TV?Não. Se a sua TV tem loja de aplicativos e o player compatível, basta instalar o app. A TV Box só vale a pena se a TV for lenta ou não tiver o aplicativo.",
         "O teste grátis funciona na Smart TV?Sim. Peça o teste no WhatsApp informando a marca da TV e siga o passo a passo enviado para o seu modelo.",
-        "Resumo: Pronto para testar? Peça o teste grátis de 5 horas no WhatsApp e avalie o serviço antes de assinar. Depois, veja os planos e leia também IPTV para iniciantes."
+        "Resumo: Pronto para testar? Peça o teste grátis de 4 horas no WhatsApp e avalie o serviço antes de assinar. Depois, veja os planos e leia também IPTV para iniciantes."
       ],
       "bullets": []
     }
@@ -356,7 +356,7 @@ export const POSTS: BlogPost[] = [
   "faq": [
     {
       "q": "Este guia sobre comprar iptv para smart tv funciona com Comprar IPTV?",
-      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Comprar IPTV, e você pode validar antes com 5 horas de teste grátis."
+      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Comprar IPTV, e você pode validar antes com 4 horas de teste grátis."
     },
     {
       "q": "Qual o ponto principal sobre Samsung ou LG: o aplicativo muda?",
@@ -364,7 +364,7 @@ export const POSTS: BlogPost[] = [
     },
     {
       "q": "Posso testar grátis antes de assinar Comprar IPTV?",
-      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso."
+      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 4 horas sem cartão e sem compromisso."
     }
   ]
 },
@@ -437,7 +437,7 @@ export const POSTS: BlogPost[] = [
         "Posso pagar IPTV no Pix sem informar cartão?Sim. O Pix não exige cartão de crédito: basta o aplicativo do banco. É um dos motivos pelos quais o Pix é o meio mais usado para assinar IPTV.",
         "O pagamento por Pix é seguro?Sim, desde que a chave seja a informada pelo atendimento no WhatsApp e você nunca compartilhe senhas ou códigos do banco. Confira a chave antes de confirmar.",
         "E se eu pagar e não receber o acesso?Envie o comprovante no WhatsApp e aguarde a conferência. A ativação acontece após a confirmação do pagamento. Guarde o comprovante: ele é a prova do pagamento.",
-        "Resumo: Pronto para testar? Peça o teste grátis de 5 horas no WhatsApp e avalie o serviço antes de assinar. Depois, veja os planos e leia também como comprar IPTV com segurança."
+        "Resumo: Pronto para testar? Peça o teste grátis de 4 horas no WhatsApp e avalie o serviço antes de assinar. Depois, veja os planos e leia também como comprar IPTV com segurança."
       ],
       "bullets": []
     }
@@ -445,7 +445,7 @@ export const POSTS: BlogPost[] = [
   "faq": [
     {
       "q": "Este guia sobre comprar iptv no pix funciona com Comprar IPTV?",
-      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Comprar IPTV, e você pode validar antes com 5 horas de teste grátis."
+      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Comprar IPTV, e você pode validar antes com 4 horas de teste grátis."
     },
     {
       "q": "Qual o ponto principal sobre Passo a passo do pagamento via Pix?",
@@ -453,7 +453,7 @@ export const POSTS: BlogPost[] = [
     },
     {
       "q": "Posso testar grátis antes de assinar Comprar IPTV?",
-      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso."
+      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 4 horas sem cartão e sem compromisso."
     }
   ]
 },
@@ -474,7 +474,7 @@ export const POSTS: BlogPost[] = [
       "id": "t1",
       "heading": "1. Pagar antes de testar",
       "paragraphs": [
-        "É o erro número um. Sem teste, você compra no escuro: não sabe se os canais abrem, se a imagem trava no horário do jogo ou se o app funciona na sua TV. O teste grátis de 5 horas existe justamente para isso — e qualquer fornecedor sério oferece.",
+        "É o erro número um. Sem teste, você compra no escuro: não sabe se os canais abrem, se a imagem trava no horário do jogo ou se o app funciona na sua TV. O teste grátis de 4 horas existe justamente para isso — e qualquer fornecedor sério oferece.",
         "Regra simples: sem teste, sem pagamento. Se o vendedor disser que só libera acesso depois do pagamento, procure outro."
       ],
       "bullets": []
@@ -519,10 +519,10 @@ export const POSTS: BlogPost[] = [
       "id": "faq",
       "heading": "Perguntas frequentes",
       "paragraphs": [
-        "Qual é o erro mais comum na primeira compra de IPTV?Pagar antes de testar. O teste grátis de 5 horas permite avaliar canais, estabilidade e compatibilidade sem gastar nada.",
+        "Qual é o erro mais comum na primeira compra de IPTV?Pagar antes de testar. O teste grátis de 4 horas permite avaliar canais, estabilidade e compatibilidade sem gastar nada.",
         "IPTV muito barato é golpe?Nem sempre, mas preço muito abaixo do mercado é um sinal de alerta forte: desconfie de instabilidade, falta de suporte e promessas impossíveis, como canais pagos sem licença ou PPV grátis.",
         "Qual plano escolher na primeira compra?O Mensal (R$35) ou o Trimestral (R$90). Depois de um ou três meses de uso estável, vale considerar o Semestral ou o Anual.",
-        "Resumo: Pronto para testar? Peça o teste grátis de 5 horas no WhatsApp e avalie o serviço antes de assinar. Depois, veja os planos e leia também como comprar IPTV com segurança."
+        "Resumo: Pronto para testar? Peça o teste grátis de 4 horas no WhatsApp e avalie o serviço antes de assinar. Depois, veja os planos e leia também como comprar IPTV com segurança."
       ],
       "bullets": []
     }
@@ -530,15 +530,15 @@ export const POSTS: BlogPost[] = [
   "faq": [
     {
       "q": "Este guia sobre 5 erros de quem compra iptv pela primeira vez funciona com Comprar IPTV?",
-      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Comprar IPTV, e você pode validar antes com 5 horas de teste grátis."
+      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Comprar IPTV, e você pode validar antes com 4 horas de teste grátis."
     },
     {
       "q": "Qual o ponto principal sobre Pagar antes de testar?",
-      "a": "É o erro número um. Sem teste, você compra no escuro: não sabe se os canais abrem, se a imagem trava no horário do jogo ou se o app funciona na sua TV. O teste grátis de 5 horas existe justamente para isso — e qualquer fornecedor sério oferece."
+      "a": "É o erro número um. Sem teste, você compra no escuro: não sabe se os canais abrem, se a imagem trava no horário do jogo ou se o app funciona na sua TV. O teste grátis de 4 horas existe justamente para isso — e qualquer fornecedor sério oferece."
     },
     {
       "q": "Posso testar grátis antes de assinar Comprar IPTV?",
-      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso."
+      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 4 horas sem cartão e sem compromisso."
     }
   ]
 },
@@ -607,7 +607,7 @@ export const POSTS: BlogPost[] = [
         "Se um anúncio acumular dois ou mais sinais desta lista, não pague — procure outro fornecedor."
       ],
       "bullets": [
-        "Peça o teste grátis de 5 horas e teste no horário de pico.",
+        "Peça o teste grátis de 4 horas e teste no horário de pico.",
         "Converse com o atendimento antes de pagar.",
         "Comece pelo plano mensal.",
         "Pague por Pix e guarde o comprovante.",
@@ -622,7 +622,7 @@ export const POSTS: BlogPost[] = [
         "Caí em um golpe de IPTV. O que fazer?Guarde comprovantes e conversas, fale com o seu banco sobre o pagamento e registre o caso. Para compras futuras, siga o checklist deste artigo: teste grátis, atendimento humano e plano mensal primeiro.",
         "IPTV barato é sempre golpe?Não, mas preço muito abaixo do mercado é um sinal de alerta. Compare preço, teste, atendimento e o que está incluído antes de decidir.",
         "Como sei se um vendedor de IPTV é confiável?Teste grátis, atendimento humano que responde dúvidas, preço plausível, pagamento por Pix com comprovante e ausência de promessas impossíveis. Se tudo isso estiver presente, é um bom sinal.",
-        "Resumo: Pronto para testar? Peça o teste grátis de 5 horas no WhatsApp e avalie o serviço antes de assinar. Depois, veja os planos e leia também como comprar IPTV com segurança."
+        "Resumo: Pronto para testar? Peça o teste grátis de 4 horas no WhatsApp e avalie o serviço antes de assinar. Depois, veja os planos e leia também como comprar IPTV com segurança."
       ],
       "bullets": []
     }
@@ -630,7 +630,7 @@ export const POSTS: BlogPost[] = [
   "faq": [
     {
       "q": "Este guia sobre golpes ao comprar iptv funciona com Comprar IPTV?",
-      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Comprar IPTV, e você pode validar antes com 5 horas de teste grátis."
+      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Comprar IPTV, e você pode validar antes com 4 horas de teste grátis."
     },
     {
       "q": "Qual o ponto principal sobre Preço impossível e promessa de 'tudo liberado'?",
@@ -638,7 +638,7 @@ export const POSTS: BlogPost[] = [
     },
     {
       "q": "Posso testar grátis antes de assinar Comprar IPTV?",
-      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso."
+      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 4 horas sem cartão e sem compromisso."
     }
   ]
 },
@@ -679,7 +679,7 @@ export const POSTS: BlogPost[] = [
       "id": "sec-3",
       "heading": "Como comparar de verdade",
       "paragraphs": [
-        "Compare o custo por mês, não o valor total: Mensal R$35 (R$35/mês), Trimestral R$90 (R$30/mês), Semestral R$170 (cerca de R$28,33/mês) e Anual R$280 (cerca de R$23,33/mês). Depois compare o que vem junto: teste grátis de 5 horas, suporte no WhatsApp, 35.000+ canais, filmes e séries, qualidade até 4K e funcionamento em Smart TV, TV Box, celular e computador."
+        "Compare o custo por mês, não o valor total: Mensal R$35 (R$35/mês), Trimestral R$90 (R$30/mês), Semestral R$170 (cerca de R$28,33/mês) e Anual R$280 (cerca de R$23,33/mês). Depois compare o que vem junto: teste grátis de 4 horas, suporte no WhatsApp, 35.000+ canais, filmes e séries, qualidade até 4K e funcionamento em Smart TV, TV Box, celular e computador."
       ],
       "bullets": []
     },
@@ -687,7 +687,7 @@ export const POSTS: BlogPost[] = [
       "id": "sec-4",
       "heading": "A conta que importa",
       "paragraphs": [
-        "Um plano de R$35 por mês que funciona todos os dias custa menos — em frustração e em retrabalho — do que um plano baratíssimo que trava no jogo, cai no filme e não tem quem atenda. O teste grátis existe para você fazer essa conta com dados, não com promessa. Teste 5 horas grátis no WhatsApp e decida depois."
+        "Um plano de R$35 por mês que funciona todos os dias custa menos — em frustração e em retrabalho — do que um plano baratíssimo que trava no jogo, cai no filme e não tem quem atenda. O teste grátis existe para você fazer essa conta com dados, não com promessa. Teste 4 horas grátis no WhatsApp e decida depois."
       ],
       "bullets": []
     }
@@ -695,7 +695,7 @@ export const POSTS: BlogPost[] = [
   "faq": [
     {
       "q": "Este guia sobre iptv barato ou iptv confiável funciona com Comprar IPTV?",
-      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Comprar IPTV, e você pode validar antes com 5 horas de teste grátis."
+      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Comprar IPTV, e você pode validar antes com 4 horas de teste grátis."
     },
     {
       "q": "Qual o ponto principal sobre O que o preço precisa cobrir?",
@@ -703,7 +703,7 @@ export const POSTS: BlogPost[] = [
     },
     {
       "q": "Posso testar grátis antes de assinar Comprar IPTV?",
-      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso."
+      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 4 horas sem cartão e sem compromisso."
     }
   ]
 },
@@ -713,7 +713,7 @@ export const POSTS: BlogPost[] = [
   "title": "IPTV para iniciantes: o que é e como começar",
   "seoTitle": "IPTV para iniciantes: o que é e como começar | Blog Comprar IPTV",
   "description": "IPTV para iniciantes: o que é IPTV em linguagem simples, o que você precisa para começar, o que significam M3U e Xtream e como pedir o teste grátis.",
-  "lead": "Se você nunca usou IPTV, os termos parecem complicados — M3U, Xtream, MAG, HLS. Não são. Este guia explica tudo em linguagem simples e mostra como começar com o teste grátis de 5 horas.",
+  "lead": "Se você nunca usou IPTV, os termos parecem complicados — M3U, Xtream, MAG, HLS. Não são. Este guia explica tudo em linguagem simples e mostra como começar com o teste grátis de 4 horas.",
   "imageAlt": "IPTV para iniciantes: o que é e como começar | Comprar IPTV",
   "date": "2026-09-29",
   "author": "Equipe Comprar IPTV",
@@ -752,7 +752,7 @@ export const POSTS: BlogPost[] = [
     },
     {
       "id": "t4",
-      "heading": "4. Como pedir o teste grátis de 5 horas",
+      "heading": "4. Como pedir o teste grátis de 4 horas",
       "paragraphs": [
         "O teste não pede cartão e não tem cobrança: quando termina, expira sozinho. Se gostar, escolha um plano — Mensal R$35, Trimestral R$90, Semestral R$170 ou Anual R$280."
       ],
@@ -769,7 +769,7 @@ export const POSTS: BlogPost[] = [
       "paragraphs": [],
       "bullets": [
         "Testar só de madrugada: teste no horário em que você realmente assiste, de preferência à noite ou durante um jogo.",
-        "Não instalar o app antes: instale antes de pedir o teste, para não gastar as 5 horas com instalação.",
+        "Não instalar o app antes: instale antes de pedir o teste, para não gastar as 4 horas com instalação.",
         "Ignorar o Wi-Fi: se o Wi-Fi é fraco longe do roteador, use cabo de rede ou aproxime o aparelho.",
         "Acreditar em promessas impossíveis: ninguém pode prometer canais pagos sem licença ou PPV grátis. Quem promete isso está vendendo problema."
       ]
@@ -780,8 +780,8 @@ export const POSTS: BlogPost[] = [
       "paragraphs": [
         "IPTV é legal?Sim. IPTV é uma tecnologia legal de transmissão de vídeo pela internet. O que não existe é promessa de canais pagos sem licença, PPV grátis ou listas piratas — desconfie de quem oferece isso.",
         "Preciso de aparelho novo para usar IPTV?Não. Se você já tem Smart TV, TV Box, Fire TV Stick, celular ou computador, provavelmente já tem tudo o que precisa. Basta instalar o aplicativo pela loja oficial.",
-        "O teste grátis pede cartão de crédito?Não. O teste de 5 horas é liberado pelo WhatsApp sem cartão. Se alguém pedir cartão para liberar um teste, não continue.",
-        "Resumo: Pronto para testar? Peça o teste grátis de 5 horas no WhatsApp e avalie o serviço antes de assinar. Depois, veja os planos e leia também IPTV barato ou confiável."
+        "O teste grátis pede cartão de crédito?Não. O teste de 4 horas é liberado pelo WhatsApp sem cartão. Se alguém pedir cartão para liberar um teste, não continue.",
+        "Resumo: Pronto para testar? Peça o teste grátis de 4 horas no WhatsApp e avalie o serviço antes de assinar. Depois, veja os planos e leia também IPTV barato ou confiável."
       ],
       "bullets": []
     }
@@ -789,7 +789,7 @@ export const POSTS: BlogPost[] = [
   "faq": [
     {
       "q": "Este guia sobre iptv para iniciantes funciona com Comprar IPTV?",
-      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Comprar IPTV, e você pode validar antes com 5 horas de teste grátis."
+      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Comprar IPTV, e você pode validar antes com 4 horas de teste grátis."
     },
     {
       "q": "Qual o ponto principal sobre O que é IPTV, em linguagem simples?",
@@ -797,7 +797,7 @@ export const POSTS: BlogPost[] = [
     },
     {
       "q": "Posso testar grátis antes de assinar Comprar IPTV?",
-      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso."
+      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 4 horas sem cartão e sem compromisso."
     }
   ]
 },
@@ -818,7 +818,7 @@ export const POSTS: BlogPost[] = [
       "id": "t1",
       "heading": "1. Teste o serviço antes de pagar",
       "paragraphs": [
-        "O teste grátis de 5 horas é a verificação mais importante: nele você avalia canais ao vivo, filmes, séries e estabilidade. Peça o teste e use-o no horário em que você realmente assiste — de preferência à noite ou durante um jogo ao vivo.",
+        "O teste grátis de 4 horas é a verificação mais importante: nele você avalia canais ao vivo, filmes, séries e estabilidade. Peça o teste e use-o no horário em que você realmente assiste — de preferência à noite ou durante um jogo ao vivo.",
         "Anote o que testar: o canal que você mais assiste, um filme em 4K, uma série legendada e um canal ao vivo no horário de pico."
       ],
       "bullets": []
@@ -865,10 +865,10 @@ export const POSTS: BlogPost[] = [
       "id": "faq",
       "heading": "Perguntas frequentes",
       "paragraphs": [
-        "Preciso testar IPTV antes de comprar?Sim. O teste grátis de 5 horas é a melhor forma de avaliar canais, estabilidade e compatibilidade com o seu aparelho — sem gastar nada.",
+        "Preciso testar IPTV antes de comprar?Sim. O teste grátis de 4 horas é a melhor forma de avaliar canais, estabilidade e compatibilidade com o seu aparelho — sem gastar nada.",
         "O que é mais importante verificar antes de comprar IPTV?O teste no horário de pico, a compatibilidade com o seu aparelho, a qualidade da internet e a existência de atendimento humano.",
         "Quantas telas posso usar ao mesmo tempo?São 2 telas simultâneas em todos os planos. Pergunte antes de assinar se mais de uma pessoa vai assistir ao mesmo tempo.",
-        "Resumo: Pronto para testar? Peça o teste grátis de 5 horas no WhatsApp e avalie o serviço antes de assinar. Depois, veja os planos e leia também 5 erros de quem compra IPTV pela primeira vez."
+        "Resumo: Pronto para testar? Peça o teste grátis de 4 horas no WhatsApp e avalie o serviço antes de assinar. Depois, veja os planos e leia também 5 erros de quem compra IPTV pela primeira vez."
       ],
       "bullets": []
     }
@@ -876,15 +876,15 @@ export const POSTS: BlogPost[] = [
   "faq": [
     {
       "q": "Este guia sobre o que verificar antes de comprar iptv funciona com Comprar IPTV?",
-      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Comprar IPTV, e você pode validar antes com 5 horas de teste grátis."
+      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Comprar IPTV, e você pode validar antes com 4 horas de teste grátis."
     },
     {
       "q": "Qual o ponto principal sobre Teste o serviço antes de pagar?",
-      "a": "O teste grátis de 5 horas é a verificação mais importante: nele você avalia canais ao vivo, filmes, séries e estabilidade. Peça o teste e use-o no horário em que você realmente assiste — de preferência à noite ou durante um jogo ao vivo."
+      "a": "O teste grátis de 4 horas é a verificação mais importante: nele você avalia canais ao vivo, filmes, séries e estabilidade. Peça o teste e use-o no horário em que você realmente assiste — de preferência à noite ou durante um jogo ao vivo."
     },
     {
       "q": "Posso testar grátis antes de assinar Comprar IPTV?",
-      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso."
+      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 4 horas sem cartão e sem compromisso."
     }
   ]
 },

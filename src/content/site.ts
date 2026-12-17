@@ -6,26 +6,26 @@ export const SITE: SiteConfig = {
   "siteUrl": "https://comprariptv.space",
   "brandName": "Comprar IPTV",
   "shortName": "ComprarIPTV",
-  "tagline": "Comprar IPTV com segurança via Pix ou cartão após teste grátis de 5h",
+  "tagline": "Comprar IPTV com segurança via Pix ou cartão após teste grátis de 4h",
   "homeTitle": "Comprar IPTV com Segurança: Pix Imediato após Teste Grátis",
-  "homeDescription": "Quer comprar IPTV confiável? Teste grátis por 5 horas sem cartão, confirme a estabilidade em 4K e ative seu plano via Pix ou cartão pelo WhatsApp.",
+  "homeDescription": "Quer comprar IPTV confiável? Teste grátis por 4 horas sem cartão, confirme a estabilidade em 4K e ative seu plano via Pix ou cartão pelo WhatsApp.",
   "themeColor": "#150e08",
   "layoutVariant": "spotlight",
   "whatsappPhone": "5562982658713",
   "whatsappFormatted": "+55 62 98265-8713",
   "whatsappDefaultKeyword": "comprar iptv",
-  "heroBadge": "Compra Transparente • Teste 5h antes de pagar • Pix ou Cartão",
+  "heroBadge": "Compra Transparente • Teste 4h antes de pagar • Pix ou Cartão",
   "heroTitleStart": "Comprar IPTV com",
   "heroTitleHighlight": "segurança real",
   "heroTitleEnd": "e suporte humano diário",
-  "heroLead": "Antes de gastar dinheiro com promessas vazias, valide tudo em 5 horas grátis sem cartão. Planos transparentes a partir de R$35 com 2 telas, Pix imediato e atendimento pós-venda.",
+  "heroLead": "Antes de gastar dinheiro com promessas vazias, valide tudo em 4 horas grátis sem cartão. Planos transparentes a partir de R$35 com 2 telas, Pix imediato e atendimento pós-venda.",
   "heroPrimaryCta": "Testar Antes de Comprar",
   "heroSecondaryCta": "Comprar Plano via WhatsApp",
   "heroAlt": "Cinema em casa 4K com assinatura IPTV segura, Comprar IPTV",
   "heroSpecs": [
     {
       "label": "Garantia Prévia",
-      "value": "Teste 5h",
+      "value": "Teste 4h",
       "detail": "Pague só depois de testar"
     },
     {
@@ -54,7 +54,7 @@ export const SITE: SiteConfig = {
     {
       "icon": "shield",
       "title": "Teste obrigatório antes",
-      "desc": "Incentivamos que você faça o teste de 5 horas antes de pagar qualquer valor, sem cartão cadastrado."
+      "desc": "Incentivamos que você faça o teste de 4 horas antes de pagar qualquer valor, sem cartão cadastrado."
     },
     {
       "icon": "zap",
@@ -166,7 +166,7 @@ export const SITE: SiteConfig = {
   "steps": [
     {
       "n": "01",
-      "title": "Valide o teste de 5h",
+      "title": "Valide o teste de 4h",
       "desc": "Peça o acesso gratuito no WhatsApp e teste na sua Smart TV, TV Box ou celular."
     },
     {
@@ -183,7 +183,7 @@ export const SITE: SiteConfig = {
   "fullSteps": [
     {
       "n": "01",
-      "title": "Solicite o teste de 5 horas",
+      "title": "Solicite o teste de 4 horas",
       "desc": "Antes de comprar, peça o teste sem cartão para avaliar canais, VOD e estabilidade."
     },
     {
@@ -214,14 +214,14 @@ export const SITE: SiteConfig = {
   ],
   "ctaTitleStart": "Compre só depois de",
   "ctaTitleHighlight": "testar grátis na sua tela",
-  "ctaDescription": "Peça suas 5 horas gratuitas agora pelo WhatsApp ou tire dúvidas direto com nossa equipe.",
+  "ctaDescription": "Peça suas 4 horas gratuitas agora pelo WhatsApp ou tire dúvidas direto com nossa equipe.",
   "ctaPrimaryLabel": "Testar Grátis Antes",
   "ctaSecondaryLabel": "Comprar Agora",
   "homeFaqTitle": "Dúvidas antes de comprar IPTV",
   "homeFaq": [
     {
       "q": "Como ter certeza de que é seguro comprar aqui?",
-      "a": "Você testa o serviço completo por 5 horas grátis antes de pagar, sem informar cartão. Além disso, o plano Mensal custa apenas R$35 sem fidelidade."
+      "a": "Você testa o serviço completo por 4 horas grátis antes de pagar, sem informar cartão. Além disso, o plano Mensal custa apenas R$35 sem fidelidade."
     },
     {
       "q": "Qual forma de pagamento é aceita?",
@@ -241,7 +241,7 @@ export const SITE: SiteConfig = {
     },
     {
       "q": "Qual plano é melhor para quem está comprando pela primeira vez?",
-      "a": "Recomendamos fazer o teste de 5h e começar pelo Mensal (R$35) ou Trimestral (R$90); depois que aprovar no dia a dia, o Anual (R$280) gera a maior economia."
+      "a": "Recomendamos fazer o teste de 4h e começar pelo Mensal (R$35) ou Trimestral (R$90); depois que aprovar no dia a dia, o Anual (R$280) gera a maior economia."
     }
   ],
   "extraFaq": [
@@ -265,9 +265,9 @@ export const SITE: SiteConfig = {
   "testeEyebrow": "Teste Antes de Pagar",
   "testeTitleStart": "Avalie primeiro, compre",
   "testeTitleHighlight": "com total confiança",
-  "testeDescription": "Nossa política é simples: você ganha 5 horas grátis para validar a qualidade antes de investir R$1.",
+  "testeDescription": "Nossa política é simples: você ganha 4 horas grátis para validar a qualidade antes de investir R$1.",
   "testeIncludes": [
-    "5 horas grátis sem informar cartão ou CPF",
+    "4 horas grátis sem informar cartão ou CPF",
     "Avaliação completa de canais 4K, filmes e séries",
     "Planos a partir de R$35 via Pix ou cartão",
     "2 telas simultâneas em todos os planos",
@@ -275,11 +275,11 @@ export const SITE: SiteConfig = {
     "Atendimento humano antes e depois da compra"
   ],
   "testeSteps": [
-    "Peça o teste de 5 horas pelo WhatsApp e informe seu aparelho.",
+    "Peça o teste de 4 horas pelo WhatsApp e informe seu aparelho.",
     "Valide canais ao vivo, VOD e estabilidade na sua rede.",
     "Se aprovar, finalize a compra via Pix ou cartão em minutos."
   ],
-  "footerSummary": "Comprar IPTV oferece assinatura IPTV transparente e segura com teste grátis prévio de 5 horas, pagamento via Pix ou cartão, 2 telas simultâneas e suporte humano diário.",
+  "footerSummary": "Comprar IPTV oferece assinatura IPTV transparente e segura com teste grátis prévio de 4 horas, pagamento via Pix ou cartão, 2 telas simultâneas e suporte humano diário.",
   "legalNotice": "Não cobramos taxas ocultas nem renovação automática sem consentimento. Verifique sempre a compatibilidade durante o teste gratuito.",
   "extraPages": [
     {
@@ -294,7 +294,7 @@ export const SITE: SiteConfig = {
         {
           "heading": "Passo 1 — Peça o teste grátis",
           "paragraphs": [
-            "Antes de assinar, teste 5 horas grátis. Chame no WhatsApp, informe o aparelho que você vai usar e receba usuário, senha e endereço do servidor. Use o teste no horário em que você mais assiste."
+            "Antes de assinar, teste 4 horas grátis. Chame no WhatsApp, informe o aparelho que você vai usar e receba usuário, senha e endereço do servidor. Use o teste no horário em que você mais assiste."
           ],
           "bullets": []
         },
@@ -330,7 +330,7 @@ export const SITE: SiteConfig = {
         {
           "heading": "Quer testar antes de decidir?",
           "paragraphs": [
-            "5 horas grátis, sem cartão. Chame no WhatsApp, receba os dados de acesso e comece a testar em minutos.",
+            "4 horas grátis, sem cartão. Chame no WhatsApp, receba os dados de acesso e comece a testar em minutos.",
             "Falar no WhatsApp →",
             "Atendimento pelo WhatsApp — 24 horas por dia, 7 dias por semana"
           ],
@@ -340,7 +340,7 @@ export const SITE: SiteConfig = {
       "faq": [
         {
           "q": "Passo 1 — Peça o teste grátis em Comprar IPTV?",
-          "a": "Antes de assinar, teste 5 horas grátis. Chame no WhatsApp, informe o aparelho que você vai usar e receba usuário, senha e endereço do servidor. Use o teste no horário em que você mais assiste."
+          "a": "Antes de assinar, teste 4 horas grátis. Chame no WhatsApp, informe o aparelho que você vai usar e receba usuário, senha e endereço do servidor. Use o teste no horário em que você mais assiste."
         },
         {
           "q": "Passo 2 — Escolha o plano em Comprar IPTV?",
@@ -391,7 +391,7 @@ export const SITE: SiteConfig = {
         {
           "heading": "Quer testar antes de decidir?",
           "paragraphs": [
-            "5 horas grátis, sem cartão. Chame no WhatsApp, receba os dados de acesso e comece a testar em minutos.",
+            "4 horas grátis, sem cartão. Chame no WhatsApp, receba os dados de acesso e comece a testar em minutos.",
             "Falar no WhatsApp →",
             "Atendimento pelo WhatsApp — 24 horas por dia, 7 dias por semana"
           ],
@@ -426,7 +426,7 @@ export const SITE: SiteConfig = {
           "heading": "Os 6 sinais de um IPTV confiável",
           "paragraphs": [],
           "bullets": [
-            "Teste grátis de verdade: 5 horas, sem cartão, com dados de acesso reais.",
+            "Teste grátis de verdade: 4 horas, sem cartão, com dados de acesso reais.",
             "Atendimento humano: responde dúvidas antes da compra e depois dela.",
             "Preço plausível: cobre servidores e suporte; desconfie de valores simbólicos.",
             "Transparência: explica planos, aparelhos compatíveis e o que está incluído.",
@@ -444,7 +444,7 @@ export const SITE: SiteConfig = {
         {
           "heading": "Como confirmar na prática",
           "paragraphs": [
-            "Peça o teste grátis, avalie no horário de pico e faça perguntas no WhatsApp antes de pagar. Um fornecedor confiável não tem pressa para receber — tem interesse em que você teste e volte. Pedir teste grátis de 5 horas.",
+            "Peça o teste grátis, avalie no horário de pico e faça perguntas no WhatsApp antes de pagar. Um fornecedor confiável não tem pressa para receber — tem interesse em que você teste e volte. Pedir teste grátis de 4 horas.",
             "Pedir teste grátis • Ver planos • Dúvidas frequentes"
           ],
           "bullets": []
@@ -452,7 +452,7 @@ export const SITE: SiteConfig = {
         {
           "heading": "Quer testar antes de decidir?",
           "paragraphs": [
-            "5 horas grátis, sem cartão. Chame no WhatsApp, receba os dados de acesso e comece a testar em minutos.",
+            "4 horas grátis, sem cartão. Chame no WhatsApp, receba os dados de acesso e comece a testar em minutos.",
             "Falar no WhatsApp →",
             "Atendimento pelo WhatsApp — 24 horas por dia, 7 dias por semana"
           ],
@@ -462,7 +462,7 @@ export const SITE: SiteConfig = {
       "faq": [
         {
           "q": "Os 6 sinais de um IPTV confiável em Comprar IPTV?",
-          "a": "Teste grátis de verdade: 5 horas, sem cartão, com dados de acesso reais. Atendimento humano: responde dúvidas antes da compra e depois dela."
+          "a": "Teste grátis de verdade: 4 horas, sem cartão, com dados de acesso reais. Atendimento humano: responde dúvidas antes da compra e depois dela."
         },
         {
           "q": "Os sinais de alerta em Comprar IPTV?",
@@ -470,7 +470,7 @@ export const SITE: SiteConfig = {
         },
         {
           "q": "Como confirmar na prática em Comprar IPTV?",
-          "a": "Peça o teste grátis, avalie no horário de pico e faça perguntas no WhatsApp antes de pagar. Um fornecedor confiável não tem pressa para receber — tem interesse em que você teste e volte. Pedir teste grátis de 5 horas."
+          "a": "Peça o teste grátis, avalie no horário de pico e faça perguntas no WhatsApp antes de pagar. Um fornecedor confiável não tem pressa para receber — tem interesse em que você teste e volte. Pedir teste grátis de 4 horas."
         }
       ]
     }
